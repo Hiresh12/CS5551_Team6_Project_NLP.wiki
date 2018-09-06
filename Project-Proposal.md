@@ -14,8 +14,8 @@ For example,
 
 ## Sample I/P Text: Hiresh is a good boy.
 ## Sample Output: 
-Name	Character
-Hiresh	Good Boy
+Name : Hiresh	
+Character : Good Boy
 
 ## System Features:
 * NLP is a web application, which can be accessed by members, who are signed up to the application.
