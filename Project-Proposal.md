@@ -15,7 +15,7 @@ For example,
 ## Sample I/P Text: 
 Hiresh is a good boy.
 ## Sample Output: 
-Name : Hiresh	
+Name : Hiresh	<bR>
 Character : Good Boy
 
 ## System Features:
