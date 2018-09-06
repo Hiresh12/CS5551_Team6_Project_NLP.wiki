@@ -12,7 +12,8 @@ To process the free form text and convert them into Structural output.
 Tokenizing the words from the input text and map them with the keywords, which are stored in Database and provide a structured output format.
 For example,
 
-## Sample I/P Text: Hiresh is a good boy.
+## Sample I/P Text: 
+Hiresh is a good boy.
 ## Sample Output: 
 Name : Hiresh	
 Character : Good Boy
