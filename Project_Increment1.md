@@ -28,9 +28,12 @@ o	Google Could Natural Language API - https://console.cloud.google.com/apis/libr
 o	Microsoft Azure (Linguistic Analysis API Preview) -https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/<br>
 ## Website Design Features
 User Interface Mockups
-
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Wireframes/Home_Wireframe.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Wireframes/Login_Wireframe.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Wireframes/Register_WireFrame.PNG)
 ## UML Diagrams
-
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/UML%20Diagrams/Essay%20Evaluation%20Class%20Diagram.JPG)
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/UML%20Diagrams/Essay%20Evaluation%20Sequence%20Diagram.JPG)
 ## Implementation tools
 * WebStorm
 
