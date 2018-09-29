@@ -11,21 +11,21 @@ To develop a web application for evaluating user’s answers for a set of questi
 Our application will evaluate answers based on Answer key for each question, so anyone who wants to evaluate their answers can use it and it will suggest some answers to the users based on the key.
 
 ## Objectives:
-•	Develop an application that help users who wants to prepare for competitive exam, interview etc.
-•	Giving suggestion to the user based on the answer key so that user can learn new things about the topics.
-•	Integrate machine learning into the software for text analysis and matching the analyzed text with answer key to evaluate the answers.
-•	System will also check for grammar error in the texts.  
+•	Develop an application that help users who wants to prepare for competitive exam, interview etc.<br>
+•	Giving suggestion to the user based on the answer key so that user can learn new things about the topics.<br>
+•	Integrate machine learning into the software for text analysis and matching the analyzed text with answer key to evaluate the answers.<br>
+•	System will also check for grammar error in the texts.  <br>
 
 ## System Features:
-•	Developed as a web application.
-•	Lightweight and user-friendly UI
-•	Integrated Facebook Online Authentication API for login feature.
+•	Developed as a web application.<br>
+•	Lightweight and user-friendly UI<br>
+•	Integrated Facebook Online Authentication API for login feature.<br>
 # Project Plan
 
 # First Increment Report
 ## Existing Services/REST API
-o	Google Could Natural Language API - https://console.cloud.google.com/apis/library/language.googleapis.com
-o	Microsoft Azure (Linguistic Analysis API Preview) -https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/
+o	Google Could Natural Language API - https://console.cloud.google.com/apis/library/language.googleapis.com<br>
+o	Microsoft Azure (Linguistic Analysis API Preview) -https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/<br>
 ## Website Design Features
 User Interface Mockups
 
@@ -41,34 +41,34 @@ User Interface Mockups
 # Project Management
 ## Work Completed
 ### Hiresh
-•	Implemented the login and Register Page
-•	Worked on Google cloud API
-•	Worked on Microsoft Azure API
+•	Implemented the login and Register Page<br>
+•	Worked on Google cloud API<br>
+•	Worked on Microsoft Azure API<br>
          
 ### Anvesh
-•	Implemented homepage with logout function.
-•	Create wireframes for application.
+•	Implemented homepage with logout function.<br>
+•	Create wireframes for application.<br>
   
 ### Bharath
-•	Worked on use case diagrams.
-•	Worked on NLP API
+•	Worked on use case diagrams.<br>
+•	Worked on NLP API<br>
 ### Prakash
-•	Worked on collecting question and framing answer keys for the questions.
-•	Worked on searching NLP API’s.
+•	Worked on collecting question and framing answer keys for the questions.<br>
+•	Worked on searching NLP API’s.<br>
 
 ## Work to Be Completed
 ### Hiresh
 •	Need to integrate the Google cloud API to analyze the text.
 
 ### Anvesh
-•	Need to implement the home page completely.
-•	Need to create page to display questions and to get answers from the user.
+•	Need to implement the home page completely.<br>
+•	Need to create page to display questions and to get answers from the user.<br>
 ### Bharath and Prakash
-•	Need to create Database system for the application.
-•	Need to integrate UI with Database.
+•	Need to create Database system for the application.<br>
+•	Need to integrate UI with Database.<br>
 # Bibliography:
-•	https://console.cloud.google.com/apis/library/language.googleapis.com
-•	https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/
+•	https://console.cloud.google.com/apis/library/language.googleapis.com<br>
+•	https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/<br>
 
 
 
