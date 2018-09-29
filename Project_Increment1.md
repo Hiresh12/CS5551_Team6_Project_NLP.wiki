@@ -34,6 +34,23 @@ User Interface Mockups
 ## UML Diagrams
 ![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/UML%20Diagrams/Essay%20Evaluation%20Class%20Diagram.JPG)
 ![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/UML%20Diagrams/Essay%20Evaluation%20Sequence%20Diagram.JPG)
+
+# Code Explantion:
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Screenshots/LoginCode.PNG)
+
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Screenshots/LoginHtml.PNG)
+
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Screenshots/Loginpage.PNG)
+
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Screenshots/SignupCode.PNG)
+
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Screenshots/SignupHtml.PNG)
+
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Screenshots/RegisterPage.PNG)
+
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Screenshots/HomePage.PNG)
+
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Screenshots/validation.PNG)
 ## Implementation tools
 * WebStorm
 
