@@ -246,9 +246,11 @@ Pending Tasks
 Prakash:
     • Testcases for Login and Register Pages.
     • Need to check for Duplicate User while registering.
+
 Bharath:
     • Testcases for Admin Page. 
     • Update Functionality for Questions.
+
 Anvesh:
     • Testcase for HomePage.
     • Duplicate Answer Details Storage needs to be fixed.
