@@ -243,6 +243,7 @@ Task Accomplished
     • Display score to the user in UI.
     • Checking grammar in user’s input.
 Pending Tasks
+
 Prakash:
     • Testcases for Login and Register Pages.
     • Need to check for Duplicate User while registering.
