@@ -24,24 +24,19 @@ Our System will estimate the correctness of answer entered by users based on key
     • Integrated Facebook Online Authentication API for login feature.
 # 3. Project Plan
 These are the below stories created for Increment2 and moved to closed status, new issues were added recently which are in open status
-![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/1.jpg)
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20Increment%203/Capture.JPG)
 
+Burndown Chart for Login and Registration Milestone with closed issues:
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20Increment%203/Capture5.JPG)
 
-
-
-
-Burndown Chart for Login and Registration Milestone with Open and closed issues:
-![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/2.jpg)
 Burndown Chart for Admin Details Milestone with Open and closed issues:
-![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/3.jpg)
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20Increment%203/Capture4.JPG)
 
-
-Burndown Chart for Homepage Implementation Milestone with Open and closed issues:
-![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/4.jpg)
+Burndown Chart for Homepage Implementation Milestone with closed issues:
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20Increment%203/Capture3.JPG)
 
 Burndown Chart for Answer Evaulation Milestone with Open and closed issues:
-![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/5.jpg)
-
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20Increment%203/Capture2.JPG)
 
 # 4. Implementation Details
 ##   Login and Registration Pages (Prakash Ravella):
