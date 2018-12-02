@@ -213,52 +213,63 @@ Output screenshots:
 
 ![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/40.jpg)
 
-
-
-
 # 5.Project Management
 ![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/41.jpg)
 ![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/42.jpg)
-![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/43.jpg)
-Task Accomplished 
-## Prakash:
-    • Login and Registration Pages are completed
-    • Once the User created using Registration Link details will be saved in Mongo Database.
-    • Using the Registered Details User can be able to Login.
-    • Validations are done for Login and Registration Pages.
-
-
-## Bharath:
-    • Created Admin Login Page to Insert questions into Database.
-    • Once the admin logged with credentials then he can be able to add the questions with keywords and Answers.
-    • Created questions will save in Mongo Database.
+![](https://github.com/Hiresh12/CS5551_Team6_Project_NLP/blob/master/Documents/Documents%20for%20increment%202/43.jpg) 
+## Task Accomplished  
+## Prakash: 
+      • Login and Registration Pages are completed
+      • Once the User created using Registration Link details will be saved in Mongo Database.
+      • Using the Registered Details User can be able to Login.
+      • Validations are done for Login and Registration Pages. 
+## Bharath: 
+     • Created Admin Login Page to Insert questions into Database. 
+     • Once the admin logged with credentials then he can be able to add the questions with keywords and Answers. 
+     • Created questions will save in Mongo Database.
+ 
 ## Anvesh:
-    • Fetch the Questions from Database and display in UI with one text box for Answer and Evaluate button.
-    • Once the answer is given by user, Answer details with questionId and UserDetails will save in Mongo Database
-    • Contact and About Pages are Created.
-    • When the User click the LogOut Button then user redirects to LoginPage
-## Hiresh :
-    • Comparing the keywords and input answer.
-    • Calculating score based on the matched keywords.
-    • Display score to the user in UI.
-    • Checking grammar in user’s input.
-Pending Tasks
+      • Fetch the Questions from Database and display in UI with one text box for Answer and Evaluate button. 
+      • Once the answer is given by user,Answer details with questionId and UserDetails will save in Mongo Database 
+      • Contact and About Pages are Created. 
+      • When the User click the LogOut Button then user redirects to LoginPage 
 
-Prakash:
-    • Testcases for Login and Register Pages.
-    • Need to check for Duplicate User while registering.
+## Hiresh : 
+      • Comparing the keywords and input answer. 
+      • Calculating score based on the matched keywords.
+      • Display score to the user in UI.
+      • Checking grammar in user’s input. 
 
-Bharath:
-    • Testcases for Admin Page. 
-    • Update Functionality for Questions.
+ 
+## Phase3- Task Completed 
 
-Anvesh:
-    • Testcase for HomePage.
-    • Duplicate Answer Details Storage needs to be fixed.
+## Prakash: 
+     • Testcases for Login and Register Pages. 
+     • Need to check for Duplicate User while registering. 
 
-Hiresh:
-    • Need to get keywords from the online sources like wikipedia other than manual updation of keyword for each answer.
-    • Negative checking like checking antonyms of the keyword are present in the text and reducing marks accordingly.
+## Bharath: 
+     • Search Functionality for Questions. 
+     • Tested admin login functionality 
+     • Tested Question and keywords insert into MongoDB 
+
+## Anvesh: 
+     • Tested whether answers inserted into MongoDB or not. 
+     • Tested Displaying Questions in Homepage in order. 
+     • Duplicate Answer Details Storage needs to be fixed. 
+  
+## Hiresh: 
+     • Negative checking like checking antonyms of the keyword are present in the text and reducing marks accordingly.
+     • Tested correctness of Answer evaluation with keywords. 
+     • Tested whether system calculating marks correctly or not. 
+
+## Work to be Completed : 
+
+## Prakash: NIL 
+## Anvesh: NIL 
+## Hiresh: 
+      • Need to get keywords from the online sources like wikepedia other than manual updation of keyword for each answer. 
+## Bharath: 
+      • Update Functionality for Questions & Keywords  
 
 ## Bibliography:
     • https://cloud.google.com/natural-language/docs/
