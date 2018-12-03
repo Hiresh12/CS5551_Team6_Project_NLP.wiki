@@ -246,6 +246,9 @@ Output screenshots:
      • Search Functionality for Questions. 
      • Tested admin login functionality 
      • Tested Question and keywords insert into MongoDB 
+     • Update Functionality for Questions & Keywords 
+     • Delete Functionality for Questions.
+
 
 ## Anvesh: 
      • Tested whether answers inserted into MongoDB or not. 
@@ -264,7 +267,7 @@ Output screenshots:
 ## Hiresh: 
       • Need to get keywords from the online sources like wikepedia other than manual updation of keyword for each answer. 
 ## Bharath: 
-      • Update Functionality for Questions & Keywords  
+      • refresh UI after every CRUD operation
 
 ## Bibliography:
     • https://cloud.google.com/natural-language/docs/
